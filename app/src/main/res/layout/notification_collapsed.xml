@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/notification_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VolumeIQ Active"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/notification_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mode: Normal | Ambient: 45 dB"
+        android:textColor="#CCCCCC"
+        android:textSize="12sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btn_library"
+            style="@android:style/Widget.Material.Button.Small"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Library"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btn_college"
+            style="@android:style/Widget.Material.Button.Small"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Indoor"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btn_outdoor"
+            style="@android:style/Widget.Material.Button.Small"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Outdoor"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btn_gaming"
+            style="@android:style/Widget.Material.Button.Small"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Gaming"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btn_auto"
+            style="@android:style/Widget.Material.Button.Small"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Auto"
+            android:textSize="10sp" />
+
+    </LinearLayout>
+</LinearLayout>
